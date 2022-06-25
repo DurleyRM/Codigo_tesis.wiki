@@ -19,6 +19,11 @@ En el presente documento se busca agrupar diez mil un (10.001) pymes colombianas
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/5pca.png)
 
+* ### Correlación componentes principales
+
+![](https://github.com/DurleyRM/Codigo_tesis/blob/master/correlacion_pca.png)
+
+
 > CODIGO
 
 * [Codigo NOTEBOOK]()
