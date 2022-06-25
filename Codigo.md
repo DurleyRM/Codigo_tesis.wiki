@@ -48,9 +48,9 @@ En el presente documento se busca agrupar diez mil un (10.001) pymes colombianas
 > CÓDIGO
 
 * [Código en formato NOTEBOOK](https://github.com/DurleyRM/Codigo_tesis/blob/master/Proyecto_pymes_rat.ipynb)
-### Para guardar primero download y luego click derecho guardar como
 
 * [Código en formato PDF](https://github.com/DurleyRM/Codigo_tesis/blob/master/Proyecto_pymes_rat.pdf)
 
 * [Código en formato html](https://github.com/DurleyRM/Codigo_tesis/blob/master/Proyecto_pymes_rat.html)
+
 ### Para guardar primero download y luego click derecho guardar como
