@@ -1,10 +1,13 @@
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/EAFIT.png)
 
-## Métodos de machine learning con algoritmos de clúster no supervisados, una alternativa de segmentación de las pymes colombianas para plantear estrategias de acuerdo con sus condiciones económicas.
+## MAESTRIA EN ADMINISTRACIÓN FINANCIERA
 
 ### Durley Yalile Ramírez Mendoza
 
-## UNIVERSIDAD EAFIT
+
+## Métodos de machine learning con algoritmos de clúster no supervisados, una alternativa de segmentación de las pymes colombianas para plantear estrategias de acuerdo con sus condiciones económicas.
+
+
 
 > ## Resumen
 
