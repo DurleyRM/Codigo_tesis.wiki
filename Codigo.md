@@ -23,25 +23,33 @@ En el presente documento se busca agrupar diez mil un (10.001) pymes colombianas
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/correlacion_pca.png)
 
-> Clúster
+> CLÚSTER
 
 * ### Numero de clústeres e inercia (50 clústeres y 12 principales)
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/50_cluster.png)
 
-> K MEANS
+> MÉTODO K MEANS
 
-* ### Ejemplo separacion usando los 3 primeros componentes principales para los cluster 11,25,42
+* ### Ejemplo separación usando los 3 primeros componentes principales para los cluster 11,25,42
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/kmeans_cluster11_25_42.png)
 
-> **Aglomerativo**
+> MÉTODO AGLOMERATIVO
 
 * ### Ejemplo separación usando los 3 primeros componentes principales para los cluster 18,1,20
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/18_1_20_agglom.png)
 
-> CODIGO
+> BASE DE DATOS FINAL
 
-* [Codigo NOTEBOOK]()
+* [BASE DE DATOS EN EXCEL](https://github.com/DurleyRM/Codigo_tesis/blob/master/agglom_clust_sratios.xlsx)
+
+> CÓDIGO
+
+* [Código en formato NOTEBOOK](https://github.com/DurleyRM/Codigo_tesis/blob/master/Proyecto_pymes_rat.ipynb)
+
+* [Código en formato PDF](https://github.com/DurleyRM/Codigo_tesis/blob/master/Proyecto_pymes_rat.pdf)
+
+* [Código en formato html](https://github.com/DurleyRM/Codigo_tesis/blob/master/Proyecto_pymes_rat.html)
 
