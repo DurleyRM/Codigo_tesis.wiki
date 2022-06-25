@@ -15,7 +15,9 @@ En el presente documento se busca agrupar diez mil un (10.001) pymes colombianas
 
 > PCA COMPONENTES PRINCIPALES
 
-* ## [Varianza explicada con 5 componentes principales](https://github.com/DurleyRM/Codigo_tesis/blob/master/5pca.png)
+* ### Varianza explicada con 5 componentes principales
+
+![](https://github.com/DurleyRM/Codigo_tesis/blob/master/5pca.png)
 
 > CODIGO
 
