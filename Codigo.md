@@ -23,6 +23,11 @@ En el presente documento se busca agrupar diez mil un (10.001) pymes colombianas
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/correlacion_pca.png)
 
+> Clúster
+
+* ### Numero de clústeres e inercia (50 clústeres y 12 principales)
+
+![](https://github.com/DurleyRM/Codigo_tesis/blob/master/50_cluster.png)
 
 > CODIGO
 
