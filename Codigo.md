@@ -29,6 +29,18 @@ En el presente documento se busca agrupar diez mil un (10.001) pymes colombianas
 
 ![](https://github.com/DurleyRM/Codigo_tesis/blob/master/50_cluster.png)
 
+> K MEANS
+
+* ### Ejemplo separacion usando los 3 primeros componentes principales para los cluster 11,25,42
+
+![](https://github.com/DurleyRM/Codigo_tesis/blob/master/kmeans_cluster11_25_42.png)
+
+> **Aglomerativo**
+
+* ### Ejemplo separación usando los 3 primeros componentes principales para los cluster 18,1,20
+
+![](https://github.com/DurleyRM/Codigo_tesis/blob/master/18_1_20_agglom.png)
+
 > CODIGO
 
 * [Codigo NOTEBOOK]()
